@@ -42,7 +42,8 @@ The output graphs and csv files are stored in the [Outputs](Outputs) folder.
 The folder consists of three sub-folders:
 1. GO EA Outputs
 2. Motif EA Outputs
-3. Pathways EA Outputs.
+3. Pathways EA Outputs
+
 Each one of them corresponds to the biological characteristic the input data was enriched with.
 
 
