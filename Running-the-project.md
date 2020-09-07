@@ -1,10 +1,8 @@
 The project consists of one main script:
-
 - enrichmentAnalysis.R
 
 
 and three additional scripts, that contain the functions called by the main script:
-
 - goPathwayEnrich.R
 - motifEnrich.R
 - visualization.R
