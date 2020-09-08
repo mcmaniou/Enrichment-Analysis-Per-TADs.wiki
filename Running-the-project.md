@@ -14,7 +14,7 @@ In order to run the project, using the sample input provided in the [Datasets](D
 source("enrichmentAnalysis.R")
 ```
 
-If you want to try different input data, the path of the file must be provided in the main script. Each input file must contain the foLlowing columns:
+If you want to try different input data, the path of the file must be provided in the main script. Each input file must contain the following columns:
 - tad_name: TAD that the event corresponds to
 - chromosome_name: chromosome that the event corresponds to
 - ID: unique event identifier
