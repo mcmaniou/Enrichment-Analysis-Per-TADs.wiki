@@ -35,9 +35,9 @@ An example of the input data is provided:
 |TAD107 | 289 | 14.61251498 | 0.0280158 | 1 | 86750000 | 87250000 | cg01712258 | 86819370 | 86819371 | ODF2L | intron | 93.6013646 | 67.43917611 | 96.91469866 | 93.22541856 | 92.76879044 | 95.9086395 | 93.18722646 | 98.4291557 | 93.33592272 | -4.775462931 |
 
 The output graphs and csv files are stored in the [Outputs](Outputs) folder.The folder consists of three subfolders:
-- GO EA Outputs (includes the folders [GO enrich all](GO enrich all) and [GO enrich per TAD](GO enrich per TAD), and each one of them includes the subfolders GO MF and GO BP)
+- GO EA Outputs (includes the folders GO enrich all and GO enrich per TAD, and each one of them includes the subfolders GO MF and GO BP)
 - Motif EA Outputs
-- Pathways EA Outputs (includes the folders [Path enrich all](Path enrich all) and [Path enrich per TAD](Path enrich per TAD))
+- Pathways EA Outputs (includes the folders Path enrich all and Path enrich per TAD)
 
 Each one of them corresponds to the biological characteristic the input data was enriched with. The enrichment analysis focused on two different directions for each biological characteristic. The statistical significance of the enriched terms (enrich all folders) and the importance of the TADs as functional genomic regions (enrich per TAD folders). The results of each type of analysis were stored mainly into two csv files for each characteristic.The first one is grouped per the enriched term and en example is presented below:
 
