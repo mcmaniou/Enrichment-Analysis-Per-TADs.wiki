@@ -11,7 +11,8 @@ In order to run the project, using the sample input provided in the [Datasets](D
 ```
 source("enrichmentAnalysis.R")
 ```
-
+<br />
+<br />
 If you want to try different input data, the path of the file must be provided in the main script. Each input file must contain the following columns:
 - tad_name: TAD that the event corresponds to
 - chromosome_name: chromosome that the event corresponds to
@@ -37,9 +38,9 @@ An example of the input data is provided:
 <br />
 The output graphs and csv files are stored in the [Outputs](Outputs) folder.
 The folder consists of three subfolders:
-1. GO EA Outputs (includes the folders [GO enrich all](GO enrich all) and [GO enrich per TAD](GO enrich per TAD), and each one of them includes the subfolders GO MF and GO BP)
-2. Motif EA Outputs
-3. Pathways EA Outputs (includes the folders [Path enrich all](Path enrich all) and [Path enrich per TAD](Path enrich per TAD))
+- GO EA Outputs (includes the folders [GO enrich all](GO enrich all) and [GO enrich per TAD](GO enrich per TAD), and each one of them includes the subfolders GO MF and GO BP)
+- Motif EA Outputs
+- Pathways EA Outputs (includes the folders [Path enrich all](Path enrich all) and [Path enrich per TAD](Path enrich per TAD))
 
 Each one of them corresponds to the biological characteristic the input data was enriched with. The enrichment analysis focused on two different directions for each biological characteristic. The statistical significance of the enriched terms (enrich all folders) and the importance of the TADs as functional genomic regions (enrich per TAD folders). The results of each type of analysis were stored mainly into two csv files for each characteristic.The first one is grouped per the enriched term and en example is presented below:
 
@@ -58,7 +59,8 @@ And the second one is grouped per TAD:
 | TAD2130 | Salivary secretion\\|Taste transduction | 0.000123989884158722\\|5.71267530160134e-23 | 0.000185984826238082\\|3.4276051809608e-22 |
 | TAD2726 | ABC transporters | 6.32E-09 | 1.89E-08 |
 | TAD2727 | ABC transporters | 9.72E-05 | 0.000185985 |
-
+<br />
+<br />
 The main script has the following inputs: 
 1. ```dbs```: vector with a list of the Enrichr libraries used for the enrichment analysis (default is the vector ```c("GO_Molecular_Function_2018", "GO_Biological_Process_2018", "KEGG_2019_Human")```, for the complete list of the Enrichr libraries type the command ```listEnrichrDbs()```) 
 2. ```genes.cover```: vector with the number of genes covered by the Enrichr libraries, which are in the ```dbs``` (taking into account the chosen libraries, default is ```c(11459,14433,7802)```) 
