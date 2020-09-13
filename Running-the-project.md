@@ -11,7 +11,7 @@ In order to run the project, using the sample input provided in the [Datasets](D
 ```
 source("enrichmentAnalysis.R")
 ```
-<br />
+
 If you want to try different input data, the path of the file must be provided in the main script. Each input file must contain the following columns:
 - tad_name: TAD that the event corresponds to
 - chromosome_name: chromosome that the event corresponds to
@@ -33,8 +33,7 @@ An example of the input data is provided:
 |TAD107 | 289 | 14.61251498 | 0.0280158 | 1 | 86750000 | 87250000 | cg00994394 | 86934606 | 86934607 | CLCA1 | transcript | 92.38667367 | 89.50392368 | 95.22734264 | 80.24889539 | 92.03805733 | 97.71302225 | 96.98258889 | 94.51910344 | 91.4530869 | 3.290292555 |
 |TAD107 | 289 | 14.61251498 | 0.0280158 | 1 | 86750000 | 87250000 | cg01118679 | 87018134 | 87018135 | CLCA4 | intron | 91.74395101 | 55.01833196 | 91.16386297 | 75.98262048 | 87.78514064 | 84.4929937 | 43.79430985 | 86.78449623 | 87.45790522 | -16.30227196 |
 |TAD107 | 289 | 14.61251498 | 0.0280158 | 1 | 86750000 | 87250000 | cg01712258 | 86819370 | 86819371 | ODF2L | intron | 93.6013646 | 67.43917611 | 96.91469866 | 93.22541856 | 92.76879044 | 95.9086395 | 93.18722646 | 98.4291557 | 93.33592272 | -4.775462931 |
-<br />
-<br />
+
 The output graphs and csv files are stored in the [Outputs](Outputs) folder.The folder consists of three subfolders:
 - GO EA Outputs (includes the folders [GO enrich all](GO enrich all) and [GO enrich per TAD](GO enrich per TAD), and each one of them includes the subfolders GO MF and GO BP)
 - Motif EA Outputs
@@ -57,8 +56,7 @@ And the second one is grouped per TAD:
 | TAD2130 | Salivary secretion\\|Taste transduction | 0.000123989884158722\\|5.71267530160134e-23 | 0.000185984826238082\\|3.4276051809608e-22 |
 | TAD2726 | ABC transporters | 6.32E-09 | 1.89E-08 |
 | TAD2727 | ABC transporters | 9.72E-05 | 0.000185985 |
-<br />
-<br />
+
 The main script has the following inputs: 
 1. ```dbs```: vector with a list of the Enrichr libraries used for the enrichment analysis (default is the vector ```c("GO_Molecular_Function_2018", "GO_Biological_Process_2018", "KEGG_2019_Human")```, for the complete list of the Enrichr libraries type the command ```listEnrichrDbs()```) 
 2. ```genes.cover```: vector with the number of genes covered by the Enrichr libraries, which are in the ```dbs``` (taking into account the chosen libraries, default is ```c(11459,14433,7802)```) 
