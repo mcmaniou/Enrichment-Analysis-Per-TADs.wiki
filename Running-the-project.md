@@ -33,7 +33,8 @@ An example of the input data is provided:
 |TAD107 | 289 | 14.61251498 | 0.0280158 | 1 | 86750000 | 87250000 | cg00994394 | 86934606 | 86934607 | CLCA1 | transcript | 92.38667367 | 89.50392368 | 95.22734264 | 80.24889539 | 92.03805733 | 97.71302225 | 96.98258889 | 94.51910344 | 91.4530869 | 3.290292555 |
 |TAD107 | 289 | 14.61251498 | 0.0280158 | 1 | 86750000 | 87250000 | cg01118679 | 87018134 | 87018135 | CLCA4 | intron | 91.74395101 | 55.01833196 | 91.16386297 | 75.98262048 | 87.78514064 | 84.4929937 | 43.79430985 | 86.78449623 | 87.45790522 | -16.30227196 |
 |TAD107 | 289 | 14.61251498 | 0.0280158 | 1 | 86750000 | 87250000 | cg01712258 | 86819370 | 86819371 | ODF2L | intron | 93.6013646 | 67.43917611 | 96.91469866 | 93.22541856 | 92.76879044 | 95.9086395 | 93.18722646 | 98.4291557 | 93.33592272 | -4.775462931 |
-
+<br />
+<br />
 The output graphs and csv files are stored in the [Outputs](Outputs) folder.
 The folder consists of three subfolders:
 1. GO EA Outputs (includes the folders [GO enrich all](GO enrich all) and [GO enrich per TAD](GO enrich per TAD), and each one of them includes the subfolders GO MF and GO BP)
